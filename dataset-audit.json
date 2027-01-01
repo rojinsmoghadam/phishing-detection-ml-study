@@ -1,0 +1,260 @@
+{
+  "csv_sha256": "35dd9aa6870643c292d68343d926869095292a7406d198305cae7435069b59c2",
+  "records": 11055,
+  "predictors": 30,
+  "target": "result",
+  "classes": {
+    "-1": {
+      "meaning": "phishing",
+      "count": 4898,
+      "percent": 44.31
+    },
+    "1": {
+      "meaning": "legitimate",
+      "count": 6157,
+      "percent": 55.69
+    }
+  },
+  "column_dtypes": {
+    "having_ip_address": "int64",
+    "url_length": "int64",
+    "shortining_service": "int64",
+    "having_at_symbol": "int64",
+    "double_slash_redirecting": "int64",
+    "prefix_suffix": "int64",
+    "having_sub_domain": "int64",
+    "sslfinal_state": "int64",
+    "domain_registration_length": "int64",
+    "favicon": "int64",
+    "port": "int64",
+    "https_token": "int64",
+    "request_url": "int64",
+    "url_of_anchor": "int64",
+    "links_in_tags": "int64",
+    "sfh": "int64",
+    "submitting_to_email": "int64",
+    "abnormal_url": "int64",
+    "redirect": "int64",
+    "on_mouseover": "int64",
+    "rightclick": "int64",
+    "popupwindow": "int64",
+    "iframe": "int64",
+    "age_of_domain": "int64",
+    "dnsrecord": "int64",
+    "web_traffic": "int64",
+    "page_rank": "int64",
+    "google_index": "int64",
+    "links_pointing_to_page": "int64",
+    "statistical_report": "int64",
+    "result": "int64"
+  },
+  "predictor_values": {
+    "having_ip_address": [
+      -1,
+      1
+    ],
+    "url_length": [
+      -1,
+      0,
+      1
+    ],
+    "shortining_service": [
+      -1,
+      1
+    ],
+    "having_at_symbol": [
+      -1,
+      1
+    ],
+    "double_slash_redirecting": [
+      -1,
+      1
+    ],
+    "prefix_suffix": [
+      -1,
+      1
+    ],
+    "having_sub_domain": [
+      -1,
+      0,
+      1
+    ],
+    "sslfinal_state": [
+      -1,
+      0,
+      1
+    ],
+    "domain_registration_length": [
+      -1,
+      1
+    ],
+    "favicon": [
+      -1,
+      1
+    ],
+    "port": [
+      -1,
+      1
+    ],
+    "https_token": [
+      -1,
+      1
+    ],
+    "request_url": [
+      -1,
+      1
+    ],
+    "url_of_anchor": [
+      -1,
+      0,
+      1
+    ],
+    "links_in_tags": [
+      -1,
+      0,
+      1
+    ],
+    "sfh": [
+      -1,
+      0,
+      1
+    ],
+    "submitting_to_email": [
+      -1,
+      1
+    ],
+    "abnormal_url": [
+      -1,
+      1
+    ],
+    "redirect": [
+      0,
+      1
+    ],
+    "on_mouseover": [
+      -1,
+      1
+    ],
+    "rightclick": [
+      -1,
+      1
+    ],
+    "popupwindow": [
+      -1,
+      1
+    ],
+    "iframe": [
+      -1,
+      1
+    ],
+    "age_of_domain": [
+      -1,
+      1
+    ],
+    "dnsrecord": [
+      -1,
+      1
+    ],
+    "web_traffic": [
+      -1,
+      0,
+      1
+    ],
+    "page_rank": [
+      -1,
+      1
+    ],
+    "google_index": [
+      -1,
+      1
+    ],
+    "links_pointing_to_page": [
+      -1,
+      0,
+      1
+    ],
+    "statistical_report": [
+      -1,
+      1
+    ]
+  },
+  "missing_values": 0,
+  "missing_by_column": {
+    "having_ip_address": 0,
+    "url_length": 0,
+    "shortining_service": 0,
+    "having_at_symbol": 0,
+    "double_slash_redirecting": 0,
+    "prefix_suffix": 0,
+    "having_sub_domain": 0,
+    "sslfinal_state": 0,
+    "domain_registration_length": 0,
+    "favicon": 0,
+    "port": 0,
+    "https_token": 0,
+    "request_url": 0,
+    "url_of_anchor": 0,
+    "links_in_tags": 0,
+    "sfh": 0,
+    "submitting_to_email": 0,
+    "abnormal_url": 0,
+    "redirect": 0,
+    "on_mouseover": 0,
+    "rightclick": 0,
+    "popupwindow": 0,
+    "iframe": 0,
+    "age_of_domain": 0,
+    "dnsrecord": 0,
+    "web_traffic": 0,
+    "page_rank": 0,
+    "google_index": 0,
+    "links_pointing_to_page": 0,
+    "statistical_report": 0,
+    "result": 0
+  },
+  "exact_duplicates": {
+    "distinct_records": 5849,
+    "records_beyond_first_occurrence": 5206,
+    "records_in_duplicate_groups": 7843
+  },
+  "predictor_groups": {
+    "all_predictors": {
+      "distinct_vectors": 5785,
+      "repeated_vector_groups": 2614,
+      "records_in_repeated_vector_groups": 7884,
+      "records_beyond_first_vector_occurrence": 5270,
+      "conflicting_label_groups": 64,
+      "records_in_conflicting_label_groups": 357,
+      "largest_group": 25
+    },
+    "without_statistical_report": {
+      "distinct_vectors": 5626,
+      "repeated_vector_groups": 2637,
+      "records_in_repeated_vector_groups": 8066,
+      "records_beyond_first_vector_occurrence": 5429,
+      "conflicting_label_groups": 63,
+      "records_in_conflicting_label_groups": 362,
+      "largest_group": 30
+    },
+    "without_statistical_report_and_timing_sensitive_features": {
+      "distinct_vectors": 3976,
+      "repeated_vector_groups": 2220,
+      "records_in_repeated_vector_groups": 9299,
+      "records_beyond_first_vector_occurrence": 7079,
+      "conflicting_label_groups": 114,
+      "records_in_conflicting_label_groups": 1203,
+      "largest_group": 67
+    }
+  },
+  "predictors_equal_to_target_or_sign_flip": [],
+  "statistical_report_by_target": {
+    "-1": {
+      "-1": 839,
+      "1": 711
+    },
+    "1": {
+      "-1": 4059,
+      "1": 5446
+    }
+  }
+}

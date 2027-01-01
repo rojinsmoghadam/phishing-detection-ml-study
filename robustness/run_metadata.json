@@ -1,0 +1,162 @@
+{
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "packages": {
+    "numpy": "2.6.0",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1",
+    "torch": "2.16.0+cpu",
+    "threadpoolctl": "3.8.0",
+    "matplotlib": "3.11.2"
+  },
+  "device": "cpu",
+  "settings": {
+    "seeds": [
+      701,
+      709,
+      719,
+      727,
+      733
+    ],
+    "validation_folds": 5,
+    "permutation_repeats": 10,
+    "permutation_seed_offset": 10000,
+    "high_confidence_error_threshold": 0.9
+  },
+  "original_experiment_config": {
+    "dataset_sha256": "35dd9aa6870643c292d68343d926869095292a7406d198305cae7435069b59c2",
+    "target": "result",
+    "phishing_source_label": -1,
+    "excluded_features": [
+      "statistical_report"
+    ],
+    "sensitivity_exclusions": [
+      "web_traffic",
+      "page_rank",
+      "google_index",
+      "links_pointing_to_page"
+    ],
+    "holdout_folds": 5,
+    "holdout_seed": 327,
+    "development_folds": 4,
+    "development_seed": 328,
+    "model_seed": 329,
+    "cpu_threads": 1,
+    "threshold": 0.5,
+    "logistic_regression": {
+      "alpha": [
+        10.0,
+        1.0,
+        0.1
+      ],
+      "max_iter": 2000,
+      "solver": "lbfgs"
+    },
+    "random_forest": {
+      "n_estimators": 160,
+      "max_features": "sqrt",
+      "max_depth": [
+        16,
+        null
+      ],
+      "min_samples_leaf": [
+        1,
+        4
+      ]
+    },
+    "mlp": {
+      "hidden_layers": [
+        [
+          32
+        ],
+        [
+          64,
+          32
+        ]
+      ],
+      "learning_rate": [
+        0.001,
+        0.003
+      ],
+      "epoch_candidates": [
+        15,
+        30,
+        60
+      ],
+      "batch_size": 128,
+      "weight_decay": 0.0001
+    }
+  },
+  "original_selected": {
+    "29 predictors": {
+      "Logistic regression": {
+        "candidate": 2,
+        "epoch_checkpoint": 0,
+        "parameters": {
+          "alpha": 1.0
+        },
+        "mean_validation_ap": 0.9831886702728516
+      },
+      "Random forest": {
+        "candidate": 1,
+        "epoch_checkpoint": 0,
+        "parameters": {
+          "max_depth": 16,
+          "min_samples_leaf": 1
+        },
+        "mean_validation_ap": 0.9870295781733216
+      },
+      "PyTorch MLP": {
+        "candidate": 4,
+        "epoch_checkpoint": 15,
+        "parameters": {
+          "hidden_layers": [
+            64,
+            32
+          ],
+          "learning_rate": 0.003,
+          "epochs": 15
+        },
+        "mean_validation_ap": 0.9867666416368133
+      }
+    },
+    "25 predictors": {
+      "Logistic regression": {
+        "candidate": 1,
+        "epoch_checkpoint": 0,
+        "parameters": {
+          "alpha": 10.0
+        },
+        "mean_validation_ap": 0.9755545745361385
+      },
+      "Random forest": {
+        "candidate": 1,
+        "epoch_checkpoint": 0,
+        "parameters": {
+          "max_depth": 16,
+          "min_samples_leaf": 1
+        },
+        "mean_validation_ap": 0.9802881873076401
+      },
+      "PyTorch MLP": {
+        "candidate": 4,
+        "epoch_checkpoint": 15,
+        "parameters": {
+          "hidden_layers": [
+            64,
+            32
+          ],
+          "learning_rate": 0.003,
+          "epochs": 15
+        },
+        "mean_validation_ap": 0.9810196739189854
+      }
+    }
+  },
+  "source_sha256": {
+    "run_metadata.json": "d71c5007d5a2882a92ec37bd347ebc1a124fed8644b9458ead91e08ca32d241c",
+    "split_assignments.csv": "80778f8c517ae0ca6e37ad7ad87d7fd8a906d7a5d49d319a188ad906a2a40bfe",
+    "test_predictions.csv": "cbd751e4c4429ee2d28a9a26349ed69a790ac463d8f9a1bc049e4a58eae0d22a"
+  }
+}

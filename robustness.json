@@ -1,0 +1,7 @@
+{
+  "seeds": [701, 709, 719, 727, 733],
+  "validation_folds": 5,
+  "permutation_repeats": 10,
+  "permutation_seed_offset": 10000,
+  "high_confidence_error_threshold": 0.9
+}

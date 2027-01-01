@@ -1,0 +1,153 @@
+feature_set,model,candidate,epoch_checkpoint,fold,parameters,validation_average_precision,fit_seconds,selected
+29 predictors,Logistic regression,1,0,1,"{""alpha"": 10.0}",0.9840449284057158,0.006271899910643697,False
+29 predictors,Logistic regression,2,0,1,"{""alpha"": 1.0}",0.9850639579343046,0.00921689998358488,True
+29 predictors,Logistic regression,3,0,1,"{""alpha"": 0.1}",0.9852259439136972,0.009020800003781915,False
+29 predictors,Random forest,1,0,1,"{""max_depth"": 16, ""min_samples_leaf"": 1}",0.987352184442142,0.43130560009740293,True
+29 predictors,Random forest,2,0,1,"{""max_depth"": 16, ""min_samples_leaf"": 4}",0.9862406931337478,0.4094188997987658,False
+29 predictors,Random forest,3,0,1,"{""max_depth"": null, ""min_samples_leaf"": 1}",0.9861454313663296,0.44011240010149777,False
+29 predictors,Random forest,4,0,1,"{""max_depth"": null, ""min_samples_leaf"": 4}",0.9862429372230173,0.4060281999409199,False
+29 predictors,PyTorch MLP,1,15,1,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 15}",0.9852772555046592,0.3113569999113679,False
+29 predictors,PyTorch MLP,1,30,1,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 30}",0.9866909969925466,0.6297892003785819,False
+29 predictors,PyTorch MLP,1,60,1,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 60}",0.9866925617709157,1.2593970003072172,False
+29 predictors,PyTorch MLP,2,15,1,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 15}",0.9848746068363567,0.3067616003099829,False
+29 predictors,PyTorch MLP,2,30,1,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 30}",0.9851867054170498,0.6196163005661219,False
+29 predictors,PyTorch MLP,2,60,1,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 60}",0.985619689893614,1.2692616004496813,False
+29 predictors,PyTorch MLP,3,15,1,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 15}",0.9876981968410306,0.42232529958710074,False
+29 predictors,PyTorch MLP,3,30,1,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 30}",0.9877962634531983,0.8349997994955629,False
+29 predictors,PyTorch MLP,3,60,1,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 60}",0.9863698465851911,1.8541643999051303,False
+29 predictors,PyTorch MLP,4,15,1,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 15}",0.9877389700843864,0.43496570037677884,True
+29 predictors,PyTorch MLP,4,30,1,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 30}",0.9887354155654933,0.8661135009024292,False
+29 predictors,PyTorch MLP,4,60,1,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 60}",0.987417282943845,1.9474984009284526,False
+29 predictors,Logistic regression,1,0,2,"{""alpha"": 10.0}",0.9879709044869038,0.008955500088632107,False
+29 predictors,Logistic regression,2,0,2,"{""alpha"": 1.0}",0.9854248235979455,0.00817280006594956,True
+29 predictors,Logistic regression,3,0,2,"{""alpha"": 0.1}",0.9846674577244201,0.009994700085371733,False
+29 predictors,Random forest,1,0,2,"{""max_depth"": 16, ""min_samples_leaf"": 1}",0.9885398783001667,0.42756780004128814,True
+29 predictors,Random forest,2,0,2,"{""max_depth"": 16, ""min_samples_leaf"": 4}",0.9886194994093082,0.42027670005336404,False
+29 predictors,Random forest,3,0,2,"{""max_depth"": null, ""min_samples_leaf"": 1}",0.9868046014982474,0.4429672001861036,False
+29 predictors,Random forest,4,0,2,"{""max_depth"": null, ""min_samples_leaf"": 4}",0.9886529417525731,0.40680989995598793,False
+29 predictors,PyTorch MLP,1,15,2,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 15}",0.9871658404291104,0.3115124001633376,False
+29 predictors,PyTorch MLP,1,30,2,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 30}",0.9863023964259519,0.619811799377203,False
+29 predictors,PyTorch MLP,1,60,2,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 60}",0.9866630252119712,1.237280499888584,False
+29 predictors,PyTorch MLP,2,15,2,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 15}",0.9861749949300069,0.31707070022821426,False
+29 predictors,PyTorch MLP,2,30,2,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 30}",0.9875749666622795,0.6276118997484446,False
+29 predictors,PyTorch MLP,2,60,2,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 60}",0.9883036886167424,1.2668161001056433,False
+29 predictors,PyTorch MLP,3,15,2,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 15}",0.9884673329760716,0.4885673001408577,False
+29 predictors,PyTorch MLP,3,30,2,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 30}",0.9865409112340053,0.9915113009046763,False
+29 predictors,PyTorch MLP,3,60,2,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 60}",0.9858613988847829,2.268811601214111,False
+29 predictors,PyTorch MLP,4,15,2,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 15}",0.9883030516798037,0.5065822000615299,True
+29 predictors,PyTorch MLP,4,30,2,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 30}",0.9854458703956972,1.0128319999203086,False
+29 predictors,PyTorch MLP,4,60,2,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 60}",0.9868345318093503,2.286483700154349,False
+29 predictors,Logistic regression,1,0,3,"{""alpha"": 10.0}",0.9795117953887988,0.007931800093501806,False
+29 predictors,Logistic regression,2,0,3,"{""alpha"": 1.0}",0.9809089516159446,0.010971899842843413,True
+29 predictors,Logistic regression,3,0,3,"{""alpha"": 0.1}",0.980879517946363,0.013211699901148677,False
+29 predictors,Random forest,1,0,3,"{""max_depth"": 16, ""min_samples_leaf"": 1}",0.984612399314137,0.49486840004101396,True
+29 predictors,Random forest,2,0,3,"{""max_depth"": 16, ""min_samples_leaf"": 4}",0.9828200543034833,0.4705266000237316,False
+29 predictors,Random forest,3,0,3,"{""max_depth"": null, ""min_samples_leaf"": 1}",0.9834505453925276,0.49133610003627837,False
+29 predictors,Random forest,4,0,3,"{""max_depth"": null, ""min_samples_leaf"": 4}",0.9826584971631965,0.46239349991083145,False
+29 predictors,PyTorch MLP,1,15,3,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 15}",0.9809148489826889,0.35311690042726696,False
+29 predictors,PyTorch MLP,1,30,3,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 30}",0.9818401038398861,0.7104953001253307,False
+29 predictors,PyTorch MLP,1,60,3,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 60}",0.9835764784346992,1.4707922996021807,False
+29 predictors,PyTorch MLP,2,15,3,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 15}",0.9816011078944271,0.3764754997100681,False
+29 predictors,PyTorch MLP,2,30,3,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 30}",0.981345519175175,0.7512463992461562,False
+29 predictors,PyTorch MLP,2,60,3,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 60}",0.9822313480790825,1.6269249999895692,False
+29 predictors,PyTorch MLP,3,15,3,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 15}",0.9841160936513411,0.5047428000252694,False
+29 predictors,PyTorch MLP,3,30,3,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 30}",0.9843883462723468,1.0112641002051532,False
+29 predictors,PyTorch MLP,3,60,3,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 60}",0.9857733723192759,2.263395400950685,False
+29 predictors,PyTorch MLP,4,15,3,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 15}",0.9846273372393561,0.4997304000426084,True
+29 predictors,PyTorch MLP,4,30,3,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 30}",0.9848739346218949,1.1677398001775146,False
+29 predictors,PyTorch MLP,4,60,3,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 60}",0.9840487078426072,2.6155526004731655,False
+29 predictors,Logistic regression,1,0,4,"{""alpha"": 10.0}",0.9806640474301176,0.007675500120967627,False
+29 predictors,Logistic regression,2,0,4,"{""alpha"": 1.0}",0.9813569479432118,0.011095399968326092,True
+29 predictors,Logistic regression,3,0,4,"{""alpha"": 0.1}",0.9813497707924199,0.01045020017772913,False
+29 predictors,Random forest,1,0,4,"{""max_depth"": 16, ""min_samples_leaf"": 1}",0.9876138506368409,0.4999369999859482,True
+29 predictors,Random forest,2,0,4,"{""max_depth"": 16, ""min_samples_leaf"": 4}",0.985223778783651,0.4766043999698013,False
+29 predictors,Random forest,3,0,4,"{""max_depth"": null, ""min_samples_leaf"": 1}",0.988009406187351,0.5317484000697732,False
+29 predictors,Random forest,4,0,4,"{""max_depth"": null, ""min_samples_leaf"": 4}",0.9848890213451855,0.48335389979183674,False
+29 predictors,PyTorch MLP,1,15,4,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 15}",0.981749345256997,0.36342149949632585,False
+29 predictors,PyTorch MLP,1,30,4,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 30}",0.9827683612948626,0.720604398753494,False
+29 predictors,PyTorch MLP,1,60,4,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 60}",0.9850156904745688,1.436804699478671,False
+29 predictors,PyTorch MLP,2,15,4,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 15}",0.9827231769192615,0.3697995003312826,False
+29 predictors,PyTorch MLP,2,30,4,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 30}",0.9853655274259943,0.7373823011294007,False
+29 predictors,PyTorch MLP,2,60,4,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 60}",0.9874275891709026,1.4643184007145464,False
+29 predictors,PyTorch MLP,3,15,4,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 15}",0.9853101477546105,0.49846679996699095,False
+29 predictors,PyTorch MLP,3,30,4,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 30}",0.9868316721593331,0.997421000385657,False
+29 predictors,PyTorch MLP,3,60,4,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 60}",0.9872976258722019,2.050101600587368,False
+29 predictors,PyTorch MLP,4,15,4,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 15}",0.9863972075437069,0.5032335005234927,True
+29 predictors,PyTorch MLP,4,30,4,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 30}",0.9871099749946417,0.9947125003673136,False
+29 predictors,PyTorch MLP,4,60,4,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 60}",0.9869041356573973,2.5573760999832302,False
+25 predictors,Logistic regression,1,0,1,"{""alpha"": 10.0}",0.9779509553493888,0.011476099956780672,True
+25 predictors,Logistic regression,2,0,1,"{""alpha"": 1.0}",0.9792629934782688,0.01150340004824102,False
+25 predictors,Logistic regression,3,0,1,"{""alpha"": 0.1}",0.9796413790277931,0.01603799988515675,False
+25 predictors,Random forest,1,0,1,"{""max_depth"": 16, ""min_samples_leaf"": 1}",0.9820148823114648,0.5484150000847876,True
+25 predictors,Random forest,2,0,1,"{""max_depth"": 16, ""min_samples_leaf"": 4}",0.9797865524580238,0.4272550998721272,False
+25 predictors,Random forest,3,0,1,"{""max_depth"": null, ""min_samples_leaf"": 1}",0.980985653590111,0.4827102997805923,False
+25 predictors,Random forest,4,0,1,"{""max_depth"": null, ""min_samples_leaf"": 4}",0.9792058170522705,0.40966140013188124,False
+25 predictors,PyTorch MLP,1,15,1,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 15}",0.9798057372382658,0.3633185997605324,False
+25 predictors,PyTorch MLP,1,30,1,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 30}",0.9822426596061149,0.7227372005581856,False
+25 predictors,PyTorch MLP,1,60,1,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 60}",0.9828076121188616,1.4689302004408091,False
+25 predictors,PyTorch MLP,2,15,1,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 15}",0.9822819286816582,0.3629375998862088,False
+25 predictors,PyTorch MLP,2,30,1,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 30}",0.9825450245122909,0.7238026999402791,False
+25 predictors,PyTorch MLP,2,60,1,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 60}",0.9829193552646593,1.465817300369963,False
+25 predictors,PyTorch MLP,3,15,1,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 15}",0.9825262898608536,0.5199823996517807,False
+25 predictors,PyTorch MLP,3,30,1,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 30}",0.9835921727852615,1.1412133993580937,False
+25 predictors,PyTorch MLP,3,60,1,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 60}",0.9834921064140758,2.4651241996325552,False
+25 predictors,PyTorch MLP,4,15,1,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 15}",0.9831748836334171,0.5195635003037751,True
+25 predictors,PyTorch MLP,4,30,1,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 30}",0.9834443168260556,1.0165649009868503,False
+25 predictors,PyTorch MLP,4,60,1,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 60}",0.9843932370377644,2.2128015006892383,False
+25 predictors,Logistic regression,1,0,2,"{""alpha"": 10.0}",0.9807831682192969,0.007314399816095829,True
+25 predictors,Logistic regression,2,0,2,"{""alpha"": 1.0}",0.9765652392210491,0.008290099911391735,False
+25 predictors,Logistic regression,3,0,2,"{""alpha"": 0.1}",0.9758690321238142,0.010997900040820241,False
+25 predictors,Random forest,1,0,2,"{""max_depth"": 16, ""min_samples_leaf"": 1}",0.9811974694623651,0.4535065998788923,True
+25 predictors,Random forest,2,0,2,"{""max_depth"": 16, ""min_samples_leaf"": 4}",0.9832874063652767,0.40654340013861656,False
+25 predictors,Random forest,3,0,2,"{""max_depth"": null, ""min_samples_leaf"": 1}",0.9814233932616736,0.47980950004421175,False
+25 predictors,Random forest,4,0,2,"{""max_depth"": null, ""min_samples_leaf"": 4}",0.9836258221422249,0.44571590004488826,False
+25 predictors,PyTorch MLP,1,15,2,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 15}",0.9785406495218467,0.35016990057192743,False
+25 predictors,PyTorch MLP,1,30,2,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 30}",0.9792741694555431,0.7041506001260132,False
+25 predictors,PyTorch MLP,1,60,2,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 60}",0.9806574543307391,1.4028392005711794,False
+25 predictors,PyTorch MLP,2,15,2,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 15}",0.978547060840306,0.3568787002004683,False
+25 predictors,PyTorch MLP,2,30,2,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 30}",0.9808995632728248,0.7119742003269494,False
+25 predictors,PyTorch MLP,2,60,2,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 60}",0.9815222696606902,1.459628300042823,False
+25 predictors,PyTorch MLP,3,15,2,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 15}",0.979972583821997,0.47496199957095087,False
+25 predictors,PyTorch MLP,3,30,2,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 30}",0.9787400175477785,0.9418417001143098,False
+25 predictors,PyTorch MLP,3,60,2,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 60}",0.9802748009469084,2.0293469997122884,False
+25 predictors,PyTorch MLP,4,15,2,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 15}",0.9831010641368003,0.4899365995079279,True
+25 predictors,PyTorch MLP,4,30,2,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 30}",0.9820993598713841,0.9698578997049481,False
+25 predictors,PyTorch MLP,4,60,2,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 60}",0.9770143452284188,2.07799360062927,False
+25 predictors,Logistic regression,1,0,3,"{""alpha"": 10.0}",0.9693981773512732,0.00742150004953146,True
+25 predictors,Logistic regression,2,0,3,"{""alpha"": 1.0}",0.9704403006144915,0.009230799973011017,False
+25 predictors,Logistic regression,3,0,3,"{""alpha"": 0.1}",0.9703180227278239,0.009385300101712346,False
+25 predictors,Random forest,1,0,3,"{""max_depth"": 16, ""min_samples_leaf"": 1}",0.9749503369459973,0.4547538000624627,True
+25 predictors,Random forest,2,0,3,"{""max_depth"": 16, ""min_samples_leaf"": 4}",0.9745236156356349,0.41911439993418753,False
+25 predictors,Random forest,3,0,3,"{""max_depth"": null, ""min_samples_leaf"": 1}",0.9751551239274955,0.46098980004899204,False
+25 predictors,Random forest,4,0,3,"{""max_depth"": null, ""min_samples_leaf"": 4}",0.9742993628672257,0.4121761000715196,False
+25 predictors,PyTorch MLP,1,15,3,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 15}",0.9703036760457024,0.34706249996088445,False
+25 predictors,PyTorch MLP,1,30,3,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 30}",0.9713664499657213,0.698435100261122,False
+25 predictors,PyTorch MLP,1,60,3,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 60}",0.9722536813688762,1.421046000206843,False
+25 predictors,PyTorch MLP,2,15,3,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 15}",0.9714621763682985,0.35669269948266447,False
+25 predictors,PyTorch MLP,2,30,3,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 30}",0.9743829507371657,0.7089246993418783,False
+25 predictors,PyTorch MLP,2,60,3,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 60}",0.9726888380766034,1.4073992990888655,False
+25 predictors,PyTorch MLP,3,15,3,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 15}",0.9759930071014224,0.47618949925526977,False
+25 predictors,PyTorch MLP,3,30,3,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 30}",0.9766806746565173,0.968944197986275,False
+25 predictors,PyTorch MLP,3,60,3,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 60}",0.9774171288809264,2.097018997417763,False
+25 predictors,PyTorch MLP,4,15,3,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 15}",0.9773859713903796,0.46368229971267283,True
+25 predictors,PyTorch MLP,4,30,3,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 30}",0.9755126063356947,0.9572539997752756,False
+25 predictors,PyTorch MLP,4,60,3,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 60}",0.9748726307362858,2.2538245001342148,False
+25 predictors,Logistic regression,1,0,4,"{""alpha"": 10.0}",0.974085997224595,0.008057500002905726,True
+25 predictors,Logistic regression,2,0,4,"{""alpha"": 1.0}",0.9754902792013667,0.008104800013825297,False
+25 predictors,Logistic regression,3,0,4,"{""alpha"": 0.1}",0.9755073505843228,0.01119200000539422,False
+25 predictors,Random forest,1,0,4,"{""max_depth"": 16, ""min_samples_leaf"": 1}",0.9829900605107333,0.47361409990116954,True
+25 predictors,Random forest,2,0,4,"{""max_depth"": 16, ""min_samples_leaf"": 4}",0.980059676205607,0.4369798998814076,False
+25 predictors,Random forest,3,0,4,"{""max_depth"": null, ""min_samples_leaf"": 1}",0.9829546271021364,0.4869127001147717,False
+25 predictors,Random forest,4,0,4,"{""max_depth"": null, ""min_samples_leaf"": 4}",0.9804000715288456,0.4490765000227839,False
+25 predictors,PyTorch MLP,1,15,4,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 15}",0.9751233364824223,0.36670520063489676,False
+25 predictors,PyTorch MLP,1,30,4,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 30}",0.9765288616470222,0.7320776009000838,False
+25 predictors,PyTorch MLP,1,60,4,"{""hidden_layers"": [32], ""learning_rate"": 0.001, ""epochs"": 60}",0.9771549950525298,1.4701717009302229,False
+25 predictors,PyTorch MLP,2,15,4,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 15}",0.9777088416968418,0.39153639995492995,False
+25 predictors,PyTorch MLP,2,30,4,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 30}",0.9790912986779112,0.7563051998149604,False
+25 predictors,PyTorch MLP,2,60,4,"{""hidden_layers"": [32], ""learning_rate"": 0.003, ""epochs"": 60}",0.9780229266446412,1.485248999670148,False
+25 predictors,PyTorch MLP,3,15,4,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 15}",0.9776289077710736,0.4914122000336647,False
+25 predictors,PyTorch MLP,3,30,4,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 30}",0.978941752586227,0.9757966003380716,False
+25 predictors,PyTorch MLP,3,60,4,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.001, ""epochs"": 60}",0.9789199472041332,2.035881700227037,False
+25 predictors,PyTorch MLP,4,15,4,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 15}",0.9804167765153444,0.4649284000042826,True
+25 predictors,PyTorch MLP,4,30,4,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 30}",0.9780599839914998,0.9501643998082727,False
+25 predictors,PyTorch MLP,4,60,4,"{""hidden_layers"": [64, 32], ""learning_rate"": 0.003, ""epochs"": 60}",0.9770500070403685,2.124397000297904,False

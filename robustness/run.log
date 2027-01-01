@@ -1,0 +1,62 @@
+INFO Script arguments: run_robustness.py
+INFO Audited CSV SHA-256 35dd9aa6870643c292d68343d926869095292a7406d198305cae7435069b59c2
+INFO Fixed original selections. No new tuning. Original holdout used only for error audit.
+INFO Seeds [701, 709, 719, 727, 733]; permutation repeats 10
+INFO 29 predictors: 8 mixed-label holdout vectors, minimum deterministic errors 15
+INFO 25 predictors: 16 mixed-label holdout vectors, minimum deterministic errors 44
+INFO Seed 701: train 7079 rows / 2531 groups, validation 1772 rows / 628 groups
+INFO Seed 701 | 29 predictors | Majority baseline | validation F1 0.000000 | ROC-AUC 0.500000 | fit 0.000236 s
+INFO Seed 701 | 29 predictors | Logistic regression | validation F1 0.909320 | ROC-AUC 0.980099 | fit 0.021016 s
+INFO Seed 701 | 29 predictors | Random forest | validation F1 0.942428 | ROC-AUC 0.987191 | fit 0.435668 s
+INFO Seed 701 | 29 predictors | validation permutation importance 12.258 s
+INFO Seed 701 | 29 predictors | PyTorch MLP | validation F1 0.930233 | ROC-AUC 0.985112 | fit 0.452857 s
+INFO Seed 701 | 25 predictors | Majority baseline | validation F1 0.000000 | ROC-AUC 0.500000 | fit 0.000219 s
+INFO Seed 701 | 25 predictors | Logistic regression | validation F1 0.916031 | ROC-AUC 0.974509 | fit 0.006732 s
+INFO Seed 701 | 25 predictors | Random forest | validation F1 0.927389 | ROC-AUC 0.978820 | fit 0.398326 s
+INFO Seed 701 | 25 predictors | validation permutation importance 10.343 s
+INFO Seed 701 | 25 predictors | PyTorch MLP | validation F1 0.910781 | ROC-AUC 0.979411 | fit 0.458403 s
+INFO Seed 709: train 7078 rows / 2531 groups, validation 1773 rows / 628 groups
+INFO Seed 709 | 29 predictors | Majority baseline | validation F1 0.000000 | ROC-AUC 0.500000 | fit 0.000250 s
+INFO Seed 709 | 29 predictors | Logistic regression | validation F1 0.913804 | ROC-AUC 0.982907 | fit 0.018910 s
+INFO Seed 709 | 29 predictors | Random forest | validation F1 0.935980 | ROC-AUC 0.987752 | fit 0.446235 s
+INFO Seed 709 | 29 predictors | validation permutation importance 12.741 s
+INFO Seed 709 | 29 predictors | PyTorch MLP | validation F1 0.930145 | ROC-AUC 0.985142 | fit 0.560031 s
+INFO Seed 709 | 25 predictors | Majority baseline | validation F1 0.000000 | ROC-AUC 0.500000 | fit 0.000314 s
+INFO Seed 709 | 25 predictors | Logistic regression | validation F1 0.902216 | ROC-AUC 0.968753 | fit 0.008405 s
+INFO Seed 709 | 25 predictors | Random forest | validation F1 0.910273 | ROC-AUC 0.976007 | fit 0.457772 s
+INFO Seed 709 | 25 predictors | validation permutation importance 11.759 s
+INFO Seed 709 | 25 predictors | PyTorch MLP | validation F1 0.901837 | ROC-AUC 0.976356 | fit 0.516344 s
+INFO Seed 719: train 7081 rows / 2530 groups, validation 1770 rows / 629 groups
+INFO Seed 719 | 29 predictors | Majority baseline | validation F1 0.000000 | ROC-AUC 0.500000 | fit 0.000307 s
+INFO Seed 719 | 29 predictors | Logistic regression | validation F1 0.924262 | ROC-AUC 0.984141 | fit 0.025386 s
+INFO Seed 719 | 29 predictors | Random forest | validation F1 0.948980 | ROC-AUC 0.991405 | fit 0.525368 s
+INFO Seed 719 | 29 predictors | validation permutation importance 13.865 s
+INFO Seed 719 | 29 predictors | PyTorch MLP | validation F1 0.937693 | ROC-AUC 0.989806 | fit 0.569393 s
+INFO Seed 719 | 25 predictors | Majority baseline | validation F1 0.000000 | ROC-AUC 0.500000 | fit 0.000361 s
+INFO Seed 719 | 25 predictors | Logistic regression | validation F1 0.915100 | ROC-AUC 0.977032 | fit 0.008723 s
+INFO Seed 719 | 25 predictors | Random forest | validation F1 0.928664 | ROC-AUC 0.982611 | fit 0.473992 s
+INFO Seed 719 | 25 predictors | validation permutation importance 11.262 s
+INFO Seed 719 | 25 predictors | PyTorch MLP | validation F1 0.914672 | ROC-AUC 0.983162 | fit 0.505811 s
+INFO Seed 727: train 7086 rows / 2537 groups, validation 1765 rows / 622 groups
+INFO Seed 727 | 29 predictors | Majority baseline | validation F1 0.000000 | ROC-AUC 0.500000 | fit 0.000309 s
+INFO Seed 727 | 29 predictors | Logistic regression | validation F1 0.935048 | ROC-AUC 0.989277 | fit 0.030386 s
+INFO Seed 727 | 29 predictors | Random forest | validation F1 0.947233 | ROC-AUC 0.991458 | fit 0.539419 s
+INFO Seed 727 | 29 predictors | validation permutation importance 13.099 s
+INFO Seed 727 | 29 predictors | PyTorch MLP | validation F1 0.947033 | ROC-AUC 0.990722 | fit 0.534901 s
+INFO Seed 727 | 25 predictors | Majority baseline | validation F1 0.000000 | ROC-AUC 0.500000 | fit 0.000280 s
+INFO Seed 727 | 25 predictors | Logistic regression | validation F1 0.916612 | ROC-AUC 0.981914 | fit 0.008386 s
+INFO Seed 727 | 25 predictors | Random forest | validation F1 0.926480 | ROC-AUC 0.984996 | fit 0.488357 s
+INFO Seed 727 | 25 predictors | validation permutation importance 11.296 s
+INFO Seed 727 | 25 predictors | PyTorch MLP | validation F1 0.928756 | ROC-AUC 0.984112 | fit 0.537600 s
+INFO Seed 733: train 7075 rows / 2527 groups, validation 1776 rows / 632 groups
+INFO Seed 733 | 29 predictors | Majority baseline | validation F1 0.000000 | ROC-AUC 0.500000 | fit 0.000343 s
+INFO Seed 733 | 29 predictors | Logistic regression | validation F1 0.920388 | ROC-AUC 0.985292 | fit 0.025720 s
+INFO Seed 733 | 29 predictors | Random forest | validation F1 0.941027 | ROC-AUC 0.988053 | fit 0.523850 s
+INFO Seed 733 | 29 predictors | validation permutation importance 14.133 s
+INFO Seed 733 | 29 predictors | PyTorch MLP | validation F1 0.928753 | ROC-AUC 0.988377 | fit 0.556522 s
+INFO Seed 733 | 25 predictors | Majority baseline | validation F1 0.000000 | ROC-AUC 0.500000 | fit 0.000281 s
+INFO Seed 733 | 25 predictors | Logistic regression | validation F1 0.929779 | ROC-AUC 0.986113 | fit 0.008927 s
+INFO Seed 733 | 25 predictors | Random forest | validation F1 0.944123 | ROC-AUC 0.988008 | fit 0.468596 s
+INFO Seed 733 | 25 predictors | validation permutation importance 11.207 s
+INFO Seed 733 | 25 predictors | PyTorch MLP | validation F1 0.919455 | ROC-AUC 0.986849 | fit 0.521679 s
+INFO Saved error audit, repeat metrics, validation importance and three figures.

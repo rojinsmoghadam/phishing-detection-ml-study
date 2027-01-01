@@ -1,0 +1,25 @@
+feature_set,model,fold,tuning_seconds_excluding_preprocessing
+29 predictors,Logistic regression,1,0.027585500152781606
+29 predictors,Random forest,1,1.8656472999136895
+29 predictors,PyTorch MLP,1,7.017819099826738
+29 predictors,Logistic regression,2,0.0304171999450773
+29 predictors,Random forest,2,1.8773916999343783
+29 predictors,PyTorch MLP,2,7.9739673000294715
+29 predictors,Logistic regression,3,0.03579870006069541
+29 predictors,Random forest,3,2.1234800000675023
+29 predictors,PyTorch MLP,3,9.096468100091442
+29 predictors,Logistic regression,4,0.032714099856093526
+29 predictors,Random forest,4,2.1884222000371665
+29 predictors,PyTorch MLP,4,8.26202329993248
+25 predictors,Logistic regression,1,0.04391020000912249
+25 predictors,Random forest,1,2.0690421001054347
+25 predictors,PyTorch MLP,1,8.20690120011568
+25 predictors,Logistic regression,2,0.030261000152677298
+25 predictors,Random forest,2,1.9944013999775052
+25 predictors,PyTorch MLP,2,7.669031800003722
+25 predictors,Logistic regression,3,0.030392100103199482
+25 predictors,Random forest,3,1.950370900100097
+25 predictors,PyTorch MLP,3,7.904122600099072
+25 predictors,Logistic regression,4,0.030846599955111742
+25 predictors,Random forest,4,2.044503499986604
+25 predictors,PyTorch MLP,4,7.826916099991649

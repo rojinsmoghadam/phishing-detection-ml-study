@@ -1,0 +1,11 @@
+partition,fold,rows,groups,legitimate,phishing
+development,,8851,3159,4929,3922
+holdout,,2204,817,1228,976
+train,1,6643,2356,3699,2944
+validation,1,2208,803,1230,978
+train,2,6643,2354,3699,2944
+validation,2,2208,805,1230,978
+train,3,6621,2381,3688,2933
+validation,3,2230,778,1241,989
+train,4,6646,2386,3701,2945
+validation,4,2205,773,1228,977

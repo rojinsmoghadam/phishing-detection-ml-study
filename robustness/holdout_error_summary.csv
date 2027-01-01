@@ -1,0 +1,17 @@
+feature_set,model,error,class_rows,errors,error_rate,groups_with_errors,errors_in_mixed_label_vectors,high_score_errors,median_phishing_score
+29 predictors,Majority baseline,FP,1228,0,0.0,0,0,0,
+29 predictors,Majority baseline,FN,976,976,1.0,398,18,976,0.0
+29 predictors,Logistic regression,FP,1228,51,0.041530944625407164,24,12,3,0.6613078713417053
+29 predictors,Logistic regression,FN,976,91,0.0932377049180328,41,12,20,0.22371423244476318
+29 predictors,Random forest,FP,1228,31,0.025244299674267102,12,11,0,0.7171794112419112
+29 predictors,Random forest,FN,976,63,0.06454918032786885,27,13,2,0.24375
+29 predictors,PyTorch MLP,FP,1228,50,0.04071661237785016,24,16,14,0.7054897546768188
+29 predictors,PyTorch MLP,FN,976,48,0.04918032786885246,20,11,14,0.3057427704334259
+25 predictors,Majority baseline,FP,1228,0,0.0,0,0,0,
+25 predictors,Majority baseline,FN,976,976,1.0,398,61,976,0.0
+25 predictors,Logistic regression,FP,1228,57,0.046416938110749185,24,23,7,0.6838619112968445
+25 predictors,Logistic regression,FN,976,94,0.09631147540983606,38,22,27,0.30224019289016724
+25 predictors,Random forest,FP,1228,49,0.039902280130293157,18,35,7,0.7565122116602379
+25 predictors,Random forest,FN,976,80,0.08196721311475409,27,20,16,0.3965030669927585
+25 predictors,PyTorch MLP,FP,1228,44,0.035830618892508145,18,26,14,0.8466049432754517
+25 predictors,PyTorch MLP,FN,976,72,0.07377049180327869,25,21,27,0.2275685891509056
